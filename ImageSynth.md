@@ -1,1 +1,1 @@
-This class contains the main code of the image synthesis. Based on connections between function modules, an execution path is calculated then the output for each pixel is calculated.
+This class contains the main code of the image synthesis. Based on connections between function modules ([Generators](Generator) and [Functions](Function)), an execution path is calculated then the output for each pixel is calculated.
