@@ -1,0 +1,1 @@
+This is the main form and contains all the nasty GUI stuff. Most of the GUI drawing however is found in ConfigManager and ConfigInstance
