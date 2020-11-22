@@ -1,4 +1,4 @@
-A Generators main task is to generate a value between 0 and 1 for a given x/y coordinate.
+A Generators main task is to generate a value between 0 and 1 for a given x/y coordinate.<br>
 This is implemented in `Function Evaluate(x As Double, y As Double) As Double`.
 Depending on the goal of the gerenator, it may take more input data in the form of parameters. A generator may define any number of parameters and provide information for the main program through `ReadOnly Property ParameterInfos As DataTable`.
 Parameters are displayed in the GUI on the left side of the function box. Their value can be fixed or set by another generator/function.
