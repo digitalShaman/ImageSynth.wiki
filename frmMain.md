@@ -1,1 +1,1 @@
-This is the main form and contains all the nasty GUI stuff. Most of the GUI drawing however is found in ConfigManager and ConfigInstance
+This is the main form and contains all the nasty GUI stuff. Most of the GUI drawing however is found in [ConfigManager](https://github.com/digitalShaman/ImageSynth/blob/master/Image%20Synth/ConfigManager.vb) and [ConfigInstance](https://github.com/digitalShaman/ImageSynth/blob/master/Image%20Synth/ConfigInstance.vb)
